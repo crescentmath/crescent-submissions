@@ -1,4 +1,4 @@
-# Frontier intake. Runs on pull requests to the submissions repository.
+# Cairn intake. Runs on pull requests to the submissions repository.
 #
 # Threat model: a pull request is untrusted input. This workflow
 #   * runs with read-only permissions and no secrets,
@@ -12,7 +12,7 @@
 # so a hostile pull request can edit this file. The checks below stop honest mistakes. The real control is the repository
 # setting "Require approval for all outside collaborators" (Settings > Actions > General), plus a maintainer reading any
 # change under .github/ before approving a run. docs/MAINTAINERS.md lists the required settings.
-name: Frontier intake
+name: Cairn intake
 
 on:
   pull_request:

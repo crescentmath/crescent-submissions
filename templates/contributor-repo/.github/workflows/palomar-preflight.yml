@@ -1,4 +1,4 @@
-# Palomar preflight, run in YOUR repository. Frontier does not run Lean; the Palomar registry does.
+# Palomar preflight, run in YOUR repository. Cairn does not run Lean; the Palomar registry does.
 #
 # This is the call Palomar documents at https://submit.palomar-registry.org/llms.txt ("Mechanical preflight").
 # Before you rely on it:

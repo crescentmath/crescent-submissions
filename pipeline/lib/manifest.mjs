@@ -1,10 +1,10 @@
-// manifest.mjs: the one definition of a Frontier submission manifest, and the one place tiers are derived.
+// manifest.mjs: the one definition of a Cairn submission manifest, and the one place tiers are derived.
 // Authors describe their work. They cannot set a tier, a rubric state, or a claim line. Those come from checks and named people.
 // Four kinds: result (a candidate solution), attempt (a logged try, failures included), prior_art (evidence-bearing literature audit),
 // reader_note (a person's read of a statement or a registry entry).
 import { KINDS, AUTONOMY, VERDICTS, OUTCOMES, FINDINGS, MODEL_CLASSES, LICENSES } from './enums.mjs';
 
-export const SCHEMA = 'frontier-submission/1';
+export const SCHEMA = 'cairn-submission/1';
 export { LICENSES };
 const ALLOWED = new Set(['schema', 'kind', 'problem', 'unit', 'proposed_cell', 'verifier', 'contributor', 'orcid', 'affiliation', 'files', 'claimed_tier', 'repository', 'commit', 'palomar_id', 'preflight_run',
   'prior_art_notes', 'limits', 'failed_attempts', 'ai_assistance', 'autonomy', 'harness', 'budget', 'outcome', 'finding', 'coverage', 'citations', 'verdict', 'concerns', 'license', 'created']);

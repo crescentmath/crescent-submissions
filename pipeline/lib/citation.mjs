@@ -25,7 +25,7 @@ export function urlProblem(u) {
 }
 
 export async function defaultFetchText(url) {
-  const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(15000), headers: { 'user-agent': 'frontier-citation-check/0.1', accept: 'text/html,text/plain;q=0.9,*/*;q=0.1' } });
+  const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(15000), headers: { 'user-agent': 'cairn-citation-check/0.1', accept: 'text/html,text/plain;q=0.9,*/*;q=0.1' } });
   const type = res.headers.get('content-type') || '';
   const buf = new Uint8Array(await res.arrayBuffer());
   return { ok: res.ok, status: res.status, type, finalUrl: res.url, text: buf.length <= MAX_BYTES ? new TextDecoder('utf-8', { fatal: false }).decode(buf) : null };

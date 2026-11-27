@@ -1,7 +1,7 @@
-# Frontier pipeline
+# Cairn pipeline
 
-The pipeline decides what Frontier is allowed to say about a contribution. It is built around one choice:
-**Frontier does not run Lean.** The Palomar registry (https://palomar-registry.org) already does the hard part: Comparator
+The pipeline decides what Cairn is allowed to say about a contribution. It is built around one choice:
+**Cairn does not run Lean.** The Palomar registry (https://palomar-registry.org) already does the hard part: Comparator
 compares a Solution against a small auditable Challenge, the Lean kernel and an independent kernel check the exported proof,
 and an editorial review reads the whole submission. The formal-conjectures project asks research proofs to link to a Palomar
 entry. Duplicating that would be worse and would put untrusted code on our runners.
@@ -11,7 +11,7 @@ entry. Duplicating that would be worse and would put untrusted code on our runne
 ```
 contributor repo ──(preflight: Palomar's reusable workflow, in their repo)──> Palomar registry (their sign-in, their choice)
         │                                                                          │
-        └── manifest PR ──> Frontier intake (reads manifest as DATA) ── asks ──────┘
+        └── manifest PR ──> Cairn intake (reads manifest as DATA) ── asks ──────┘
                                    │         the registry's public JSON, trusts nothing the author wrote
                                    ▼
                      results/*.json ──(a person runs ingest.mjs at release time)──> data/contributions.json ──> site
@@ -37,8 +37,8 @@ contributor repo ──(preflight: Palomar's reusable workflow, in their repo)�
 
 ## Limits stated plainly
 
-- A registry entry proves the entry's own Challenge. Whether it equals the Frontier problem's formal statement is a fidelity
-  review by a person, so a Machine-verified Frontier page still says no person has reviewed the statement.
+- A registry entry proves the entry's own Challenge. Whether it equals the Cairn problem's formal statement is a fidelity
+  review by a person, so a Machine-verified Cairn page still says no person has reviewed the statement.
 - Nothing here has been run inside real GitHub Actions. The two workflows are linted and their YAML parses, and the logic is
   tested (including live against the real registry), but a workflow's first real run will show what a lint cannot.
 - The Palomar commit pinned in the contributor template was the head of `PalomarSubmission` main on 2026-11-24. Re-pin from

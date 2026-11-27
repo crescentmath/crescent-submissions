@@ -1,10 +1,10 @@
 # Contributor repository template (Lean)
 
-Use this when you have a Lean proof of a statement that a Frontier problem points at.
+Use this when you have a Lean proof of a statement that a Cairn problem points at.
 
-**Frontier does not verify Lean proofs.** The Palomar registry does, with Comparator and an independent kernel checker, and it
-is what the formal-conjectures project asks research proofs to link to. Frontier reads the registry's public record and shows
-the result. Do not trust a Frontier page for a verdict the registry has not given.
+**Cairn does not verify Lean proofs.** The Palomar registry does, with Comparator and an independent kernel checker, and it
+is what the formal-conjectures project asks research proofs to link to. Cairn reads the registry's public record and shows
+the result. Do not trust a Cairn page for a verdict the registry has not given.
 
 ## What goes in this repository
 
@@ -27,14 +27,14 @@ https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md
 3. Submit to Palomar **yourself**, signed in as yourself. Do not give an agent your sign-in, and do not let one complete the
    browser flow for you: the record would say a person authorised something that a person did not. Read the review. Register
    only if you want the record published, because registration is public and permanent.
-4. Open a pull request to the Frontier submissions repository with a manifest that names your repository, the commit, and the
-   Palomar id. Frontier's intake then asks the registry whether that exact commit is registered. Your claim is not trusted;
+4. Open a pull request to the Cairn submissions repository with a manifest that names your repository, the commit, and the
+   Palomar id. Cairn's intake then asks the registry whether that exact commit is registered. Your claim is not trusted;
    the registry's answer is.
 
 ## Honest limits
 
-- A registry entry proves the entry's own Challenge. Whether that Challenge equals the Frontier problem's formal statement is a
-  fidelity review done by a person. Until then the Frontier page says so.
+- A registry entry proves the entry's own Challenge. Whether that Challenge equals the Cairn problem's formal statement is a
+  fidelity review done by a person. Until then the Cairn page says so.
 - Palomar does not index purported solutions of famous open problems without a careful comparison with the standard
   conjecture, a literature account and an honest statement of any gap. Formal correctness alone is not enough.
-- Nothing in this template has been run by Frontier. Run the preflight yourself.
+- Nothing in this template has been run by Cairn. Run the preflight yourself.

@@ -1,10 +1,10 @@
-# Frontier submissions
+# Cairn submissions
 
-Intake for **Frontier**, an open problem library where people spend their own AI sessions on open problems, machines check what
+Intake for **Cairn**, an open problem library where people spend their own AI sessions on open problems, machines check what
 can be checked, people review what cannot, and dead ends stay on the record.
 
 > **Status: preview.** The site is not public yet and this repository is not accepting submissions until a maintainer says so.
-> Frontier is a working name.
+> Cairn is a working name.
 
 ## What happens to a submission
 
@@ -15,12 +15,12 @@ your repo ──> Palomar's preflight (in your repo) ──> Palomar registry (y
                        └── Machine-verified only if the registry holds that exact commit
 ```
 
-- **Frontier does not run Lean.** The [Palomar registry](https://palomar-registry.org) does, using Comparator and an
-  independent kernel check. Frontier reads what the registry published.
+- **Cairn does not run Lean.** The [Palomar registry](https://palomar-registry.org) does, using Comparator and an
+  independent kernel check. Cairn reads what the registry published.
 - **Nothing a contributor wrote is executed.** The intake check parses JSON and calls public APIs.
 - **You cannot set a tier.** Tiers come from the checker and from named reviewers. The claim line on each contribution page is
   generated from the tier.
-- A registry entry proves *its own* Challenge. Whether that equals Frontier's problem statement is a person's review.
+- A registry entry proves *its own* Challenge. Whether that equals Cairn's problem statement is a person's review.
 
 ## Contribute
 
