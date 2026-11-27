@@ -1,0 +1,27 @@
+# Palomar preflight, run in YOUR repository. Frontier does not run Lean; the Palomar registry does.
+#
+# This is the call Palomar documents at https://submit.palomar-registry.org/llms.txt ("Mechanical preflight").
+# Before you rely on it:
+#   1. Re-read that page. The pinned commit below was the head of PalomarRegistry/PalomarSubmission main on 2026-11-24
+#      and may be stale. Pin BOTH the `uses:` reference and `pipeline_commit` to the same full commit.
+#   2. Edit authorization_relationship so it is true for you. It is a declaration, not a formality.
+#   3. A passing preflight is advisory. It does not run the editorial review or register anything.
+#
+# Everything about what Palomar requires of the repository lives in its policy. This file does not restate it:
+#   https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md
+name: Palomar preflight
+
+on:
+  workflow_dispatch:
+
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@14aa8d6b3c2f14a8540605e37144560b9a00e7e7
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 14aa8d6b3c2f14a8540605e37144560b9a00e7e7
+      request_id: preflight001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

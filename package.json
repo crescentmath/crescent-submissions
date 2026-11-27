@@ -1,0 +1,16 @@
+{
+  "name": "frontier-submissions",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Intake for Frontier submissions. Reads manifests as data and asks the Palomar registry. Runs no contributor code.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node pipeline/tests/run.mjs",
+    "test:live": "node pipeline/tests/run.mjs --live",
+    "intake": "node pipeline/intake-check.mjs --problems registry/problems.json"
+  },
+  "license": "MIT"
+}

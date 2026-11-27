@@ -1,0 +1,1231 @@
+[
+  {
+    "id": "EQ-1-2",
+    "family": "equilibrium-classes",
+    "cell": [
+      1,
+      2
+    ],
+    "title": "Certified near-sphere realization of class (1, 2)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 1 stable and 2 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-1-3",
+    "family": "equilibrium-classes",
+    "cell": [
+      1,
+      3
+    ],
+    "title": "Certified near-sphere realization of class (1, 3)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 1 stable and 3 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-1-4",
+    "family": "equilibrium-classes",
+    "cell": [
+      1,
+      4
+    ],
+    "title": "Certified near-sphere realization of class (1, 4)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 1 stable and 4 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-1-5",
+    "family": "equilibrium-classes",
+    "cell": [
+      1,
+      5
+    ],
+    "title": "Certified near-sphere realization of class (1, 5)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 1 stable and 5 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-2-1",
+    "family": "equilibrium-classes",
+    "cell": [
+      2,
+      1
+    ],
+    "title": "Certified near-sphere realization of class (2, 1)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 2 stable and 1 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-2-3",
+    "family": "equilibrium-classes",
+    "cell": [
+      2,
+      3
+    ],
+    "title": "Certified near-sphere realization of class (2, 3)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 2 stable and 3 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-2-4",
+    "family": "equilibrium-classes",
+    "cell": [
+      2,
+      4
+    ],
+    "title": "Certified near-sphere realization of class (2, 4)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 2 stable and 4 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-2-5",
+    "family": "equilibrium-classes",
+    "cell": [
+      2,
+      5
+    ],
+    "title": "Certified near-sphere realization of class (2, 5)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 2 stable and 5 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-3-1",
+    "family": "equilibrium-classes",
+    "cell": [
+      3,
+      1
+    ],
+    "title": "Certified near-sphere realization of class (3, 1)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 3 stable and 1 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-3-2",
+    "family": "equilibrium-classes",
+    "cell": [
+      3,
+      2
+    ],
+    "title": "Certified near-sphere realization of class (3, 2)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 3 stable and 2 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-3-4",
+    "family": "equilibrium-classes",
+    "cell": [
+      3,
+      4
+    ],
+    "title": "Certified near-sphere realization of class (3, 4)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 3 stable and 4 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-3-5",
+    "family": "equilibrium-classes",
+    "cell": [
+      3,
+      5
+    ],
+    "title": "Certified near-sphere realization of class (3, 5)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 3 stable and 5 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-4-1",
+    "family": "equilibrium-classes",
+    "cell": [
+      4,
+      1
+    ],
+    "title": "Certified near-sphere realization of class (4, 1)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 4 stable and 1 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-4-2",
+    "family": "equilibrium-classes",
+    "cell": [
+      4,
+      2
+    ],
+    "title": "Certified near-sphere realization of class (4, 2)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 4 stable and 2 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-4-3",
+    "family": "equilibrium-classes",
+    "cell": [
+      4,
+      3
+    ],
+    "title": "Certified near-sphere realization of class (4, 3)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 4 stable and 3 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-4-5",
+    "family": "equilibrium-classes",
+    "cell": [
+      4,
+      5
+    ],
+    "title": "Certified near-sphere realization of class (4, 5)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 4 stable and 5 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-5-1",
+    "family": "equilibrium-classes",
+    "cell": [
+      5,
+      1
+    ],
+    "title": "Certified near-sphere realization of class (5, 1)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 5 stable and 1 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-5-2",
+    "family": "equilibrium-classes",
+    "cell": [
+      5,
+      2
+    ],
+    "title": "Certified near-sphere realization of class (5, 2)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 5 stable and 2 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-5-3",
+    "family": "equilibrium-classes",
+    "cell": [
+      5,
+      3
+    ],
+    "title": "Certified near-sphere realization of class (5, 3)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 5 stable and 3 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "EQ-5-4",
+    "family": "equilibrium-classes",
+    "cell": [
+      5,
+      4
+    ],
+    "title": "Certified near-sphere realization of class (5, 4)",
+    "statement": "Find a homogeneous, strictly convex body whose radius is the unit sphere plus a small real combination of spherical harmonics, with exactly 5 stable and 4 unstable equilibrium points, and count them rigorously. The count must enclose the centroid, because certified counts equal equilibrium counts only for strictly convex bodies.",
+    "verifier": "certificate",
+    "status": "open",
+    "pin": null,
+    "sources": [
+      {
+        "label": "Single-harmonic class map and parity obstruction",
+        "ref": "arXiv:2608.11213",
+        "url": "https://arxiv.org/abs/2608.11213"
+      },
+      {
+        "label": "Langi and Varkonyi, survey",
+        "ref": "arXiv:2407.19177",
+        "url": "https://arxiv.org/abs/2407.19177"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-10",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 10: a prime plus at most k powers of two",
+    "statement": "Is there some k such that every sufficiently large natural number is the sum of a prime and at most k powers of 2?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/10.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 10",
+        "ref": "FormalConjectures/ErdosProblems/10.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/10.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/10",
+        "url": "https://www.erdosproblems.com/10"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-100",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 100: diameter of well-separated distance sets",
+    "statement": "For n points in the plane in which any two distinct distances differ by at least 1, is the diameter at least C n for some constant C > 0, for all large n? A stronger variant asks for a diameter of at least n - 1.",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/100.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 100",
+        "ref": "FormalConjectures/ErdosProblems/100.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/100.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/100",
+        "url": "https://www.erdosproblems.com/100"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-101",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 101: lines with exactly four points",
+    "statement": "Given n points in the plane with no five on a line, is the number of lines containing exactly four of the points o(n^2)?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/101.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 101",
+        "ref": "FormalConjectures/ErdosProblems/101.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/101.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/101",
+        "url": "https://www.erdosproblems.com/101"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-102",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 102: rich lines force a very rich line",
+    "statement": "For fixed c > 0, take n points in the plane with at least c n^2 lines that each contain more than three of the points. Must some line contain a number of points that tends to infinity with n? The file also records, as open, whether five points on one line is forced.",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/102.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 102",
+        "ref": "FormalConjectures/ErdosProblems/102.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/102.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/102",
+        "url": "https://www.erdosproblems.com/102"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-5",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 5",
+    "statement": "Let $C\\geq 0$. Is there an infinite sequence of $n_i$ such that $$\\lim_{i\\to \\infty}\\frac{p_{n_i+1}-p_{n_i}}{\\log n_i}=C?$$ We formalise \"an infinite sequence of $n_i$\" as a strictly monotone sequence of indices `n : ℕ → ℕ`. Note that the numerator is the gap between the two *consecutive* primes $p_{n_i}$ and $p_{n_i+1}$, which is `primeGap (n i)`, and not the gap between the primes indexed by two consecutive members of the sequence.",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/5.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 5",
+        "ref": "FormalConjectures/ErdosProblems/5.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/5.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/5",
+        "url": "https://www.erdosproblems.com/5"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-7",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 7",
+    "statement": "Is there a covering system all of whose moduli are odd (and greater than 1)?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/7.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 7",
+        "ref": "FormalConjectures/ErdosProblems/7.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/7.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/7",
+        "url": "https://www.erdosproblems.com/7"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-9",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 9",
+    "statement": "Is the upper density of the set of odd numbers that cannot be expressed as a prime plus two powers of 2 positive?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/9.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 9",
+        "ref": "FormalConjectures/ErdosProblems/9.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/9.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/9",
+        "url": "https://www.erdosproblems.com/9"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-11",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 11",
+    "statement": "Is every large odd integer $n$ the sum of a squarefree number and a power of 2?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/11.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 11",
+        "ref": "FormalConjectures/ErdosProblems/11.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/11.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/11",
+        "url": "https://www.erdosproblems.com/11"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-12",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 12",
+    "statement": "Let $A$ be an infinite set such that there are no distinct $a,b,c \\in A$ such that $a \\mid (b+c)$ and $b,c > a$. Is it true that $∑_{n \\in A} \\frac{1}{n} < \\infty$?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/12.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 12",
+        "ref": "FormalConjectures/ErdosProblems/12.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/12.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/12",
+        "url": "https://www.erdosproblems.com/12"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-14",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 14",
+    "statement": "Let $A ⊆ \\mathbb{N}$. Let $B ⊆ \\mathbb{N}$ be the set of integers which are representable in exactly one way as the sum of two elements from $A$. Is it true that for all $\\epsilon > 0$ and large $N$, $|\\{1,\\ldots,N\\} \\setminus B| \\gg_\\epsilon N^{1/2 - \\epsilon}$?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/14.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 14",
+        "ref": "FormalConjectures/ErdosProblems/14.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/14.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/14",
+        "url": "https://www.erdosproblems.com/14"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-15",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 15",
+    "statement": "Is it true that $\\sum_{n=1}^\\infty(-1)^n\\frac{n}{p_n}$ converges, where $p_n$ is the sequence of primes? Note: In the problem statement, $p_n$ is the $n$-th prime, indexed such that $p_1=2, p_2=3, \\ldots$. We 0-index here to reflect how Nat.nth works. Note: convergence here is convergence of the sequence of partial sums, which is what the problem asks about. `Summable` would be the wrong notion: it is unconditional summability, equivalent over $\\mathbb{R}$ to absolute convergence, and $\\sum_n n/p_n$ diverges.",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/15.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 15",
+        "ref": "FormalConjectures/ErdosProblems/15.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/15.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/15",
+        "url": "https://www.erdosproblems.com/15"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-17",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 17",
+    "statement": "**Erdős Problem 17.** Are there infinitely many cluster primes?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/17.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 17",
+        "ref": "FormalConjectures/ErdosProblems/17.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/17.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/17",
+        "url": "https://www.erdosproblems.com/17"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-19",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 19",
+    "statement": "If $G$ is an edge-disjoint union of $n$ copies of $K_n$, then is $\\chi(G) = n$?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/19.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 19",
+        "ref": "FormalConjectures/ErdosProblems/19.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/19.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/19",
+        "url": "https://www.erdosproblems.com/19"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-20",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 20",
+    "statement": "Is it true that $f(n,k) < c_k^n$ for some constant $c_k>0$ and for all $n > 0$?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/20.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 20",
+        "ref": "FormalConjectures/ErdosProblems/20.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/20.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/20",
+        "url": "https://www.erdosproblems.com/20"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-23",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 23",
+    "statement": "Can every triangle-free graph on $5n$ vertices be made bipartite by deleting at most $n^2$ edges?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/23.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 23",
+        "ref": "FormalConjectures/ErdosProblems/23.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/23.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/23",
+        "url": "https://www.erdosproblems.com/23"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-25",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 25",
+    "statement": "Let $n_1 < n_2 < \\dots$ be an arbitrary sequence of integers, each with an associated residue class $a_i \\pmod{n_i}$. Let $A$ be the set of integers $n$ such that for every $i$ either $n < n_i$ or $n \\not\\equiv a_i \\pmod{n_i}$. Must the logarithmic density of $A$ exist?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/25.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 25",
+        "ref": "FormalConjectures/ErdosProblems/25.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/25.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/25",
+        "url": "https://www.erdosproblems.com/25"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-28",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 28",
+    "statement": "If $A ⊆ \\mathbb{N}$ is such that $A + A$ contains all but finitely many integers then $\\limsup 1_A ∗ 1_A(n) = \\infty$.",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/28.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 28",
+        "ref": "FormalConjectures/ErdosProblems/28.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/28.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/28",
+        "url": "https://www.erdosproblems.com/28"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-30",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 30",
+    "statement": "Is it true that, for every $\\varepsilon > 0$, $h(N) = \\sqrt N + O_{\\varepsilon}(N^\\varepsilon)$",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/30.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 30",
+        "ref": "FormalConjectures/ErdosProblems/30.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/30.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/30",
+        "url": "https://www.erdosproblems.com/30"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-32",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 32",
+    "statement": "Does there exist a set $A \\subseteq \\mathbb{N}$ such that $|A \\cap \\{1, \\ldots, N\\}| = o((\\log N)^2)$ and every sufficiently large integer can be written as $p + a$ for some prime $p$ and $a \\in A$?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/32.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 32",
+        "ref": "FormalConjectures/ErdosProblems/32.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/32.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/32",
+        "url": "https://www.erdosproblems.com/32"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-33",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 33",
+    "statement": "Let `A ⊆ ℕ` be a set such that every integer can be written as `n^2 + a` for some `a` in `A` and `n ≥ 0`. What is the smallest possible value of `lim sup n → ∞ |A ∩ {1, …, N}| / N^(1/2)`?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/33.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 33",
+        "ref": "FormalConjectures/ErdosProblems/33.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/33.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/33",
+        "url": "https://www.erdosproblems.com/33"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-39",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 39",
+    "statement": "Is there an infinite Sidon set $A\\subset \\mathbb{N}$ such that $\\lvert A\\cap \\{1\\ldots,N\\}\\rvert \\gg_\\epsilon N^{1/2-\\epsilon}$ for all $\\varepsilon > 0$?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/39.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 39",
+        "ref": "FormalConjectures/ErdosProblems/39.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/39.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/39",
+        "url": "https://www.erdosproblems.com/39"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-40",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 40",
+    "statement": "For what functions $g(N) → \\infty$ is it true that $$\\lvert A\\cap \\{1,\\ldots,N\\}\\rvert \\gg \\frac{N^{1/2}}{g(N)}$$ implies $\\limsup 1_A\\ast 1_A(n)=\\infty$?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/40.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 40",
+        "ref": "FormalConjectures/ErdosProblems/40.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/40.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/40",
+        "url": "https://www.erdosproblems.com/40"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-41",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 41",
+    "statement": "Let $A \\subset \\mathbb{N}$ be an infinite set such that the triple sums $a+b+c$ are all distinct for $a,b,c \\in A$ (aside from the trivial coincidences). Is it true that $$\\liminf_{N \\to \\infty} \\frac{\\lvert A \\cap \\{1,\\ldots,N\\}\\rvert}{N^{1/3}}=0?$$",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/41.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 41",
+        "ref": "FormalConjectures/ErdosProblems/41.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/41.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/41",
+        "url": "https://www.erdosproblems.com/41"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-50",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 50",
+    "statement": "Let $f$ be the asymptotic distribution function of $\\varphi(n)/n$, so that for each $c \\in [0,1]$, $f(c)$ is the natural density of $\\{n : \\varphi(n) < cn\\}$. Is it true that there is no $x$ such that the derivative $f'(x)$ exists and is positive?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/50.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 50",
+        "ref": "FormalConjectures/ErdosProblems/50.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/50.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/50",
+        "url": "https://www.erdosproblems.com/50"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-51",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 51",
+    "statement": "Is there an infinite set $A \\subset \\mathbb{N}$ such that for every $a \\in A$, there is an integer n such that $\\phi(n)=a$, and yet if $n_a$ is the smallest such integer, then $\\frac{n_a}{a} → \\infty$ as $a → ∞$?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/51.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 51",
+        "ref": "FormalConjectures/ErdosProblems/51.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/51.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/51",
+        "url": "https://www.erdosproblems.com/51"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-52",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 52",
+    "statement": "Let $A$ be a finite set of integers. Is it true that for every $\\epsilon>0$ $\\max( \\lvert A+A\\rvert,\\lvert AA\\rvert)\\gg_\\epsilon \\lvert A\\rvert^{2-\\epsilon}?$",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/52.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 52",
+        "ref": "FormalConjectures/ErdosProblems/52.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/52.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/52",
+        "url": "https://www.erdosproblems.com/52"
+      }
+    ]
+  },
+  {
+    "id": "FC-ERDOS-60",
+    "family": "formal-conjectures",
+    "cell": null,
+    "title": "Erdos Problem 60",
+    "statement": "Does every graph on $n$ vertices with $>\\mathrm{ex}(n;C_4)$ edges contain $\\gg n^{1/2}$ many copies of $C_4$?",
+    "verifier": "lean",
+    "status": "open",
+    "pin": {
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "86a2f58a4d7a3a0637d15d5b2ce627592b54b956",
+      "path": "FormalConjectures/ErdosProblems/60.lean",
+      "read": "2026-11-24"
+    },
+    "sources": [
+      {
+        "label": "Lean statement, Erdos 60",
+        "ref": "FormalConjectures/ErdosProblems/60.lean @ 86a2f58a4d",
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/60.lean"
+      },
+      {
+        "label": "Problem page",
+        "ref": "erdosproblems.com/60",
+        "url": "https://www.erdosproblems.com/60"
+      }
+    ]
+  }
+]

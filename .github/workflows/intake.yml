@@ -1,0 +1,76 @@
+# Frontier intake. Runs on pull requests to the submissions repository.
+#
+# Threat model: a pull request is untrusted input. This workflow
+#   * runs with read-only permissions and no secrets,
+#   * takes the checking code from the BASE commit, never from the pull request,
+#   * refuses a pull request that touches anything outside submissions/,
+#   * reads manifests as data and never builds, imports or executes contributor code,
+#   * has a short timeout.
+# Lean verification does not happen here. It happens at the Palomar registry; this job only asks the registry.
+#
+# What this does NOT protect against: for a pull_request event GitHub runs the workflow file from the pull request itself,
+# so a hostile pull request can edit this file. The checks below stop honest mistakes. The real control is the repository
+# setting "Require approval for all outside collaborators" (Settings > Actions > General), plus a maintainer reading any
+# change under .github/ before approving a run. docs/MAINTAINERS.md lists the required settings.
+name: Frontier intake
+
+on:
+  pull_request:
+    paths:
+      - 'submissions/**'
+      - '.github/**'
+      - 'pipeline/**'
+      - 'registry/**'
+
+permissions:
+  contents: read
+
+jobs:
+  intake:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out trusted code from the base commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+
+      - name: Check out the pull request, for reading only
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: A submission pull request may only touch submissions/
+        working-directory: pr
+        run: |
+          changed=$(git diff --name-only "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}")
+          echo "$changed"
+          bad=$(echo "$changed" | grep -v '^submissions/' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::This pull request changes files outside submissions/. Maintainers change those directly."
+            echo "$bad"
+            exit 1
+          fi
+
+      - name: Intake check (manifests as data, registry lookups, no contributor code)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node trusted/pipeline/intake-check.mjs \
+            --problems trusted/registry/problems.json \
+            --units trusted/registry/work-units.json \
+            --submissions pr/submissions \
+            --out results
+
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: intake-results
+          path: results
+          if-no-files-found: ignore
