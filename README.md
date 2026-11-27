@@ -44,3 +44,5 @@ Node 20 or newer. No dependencies.
 ## Licence
 
 MIT, see [LICENSE](LICENSE). Contributions to `submissions/` carry the licence named in their manifest.
+
+<!-- intake test: this line is outside submissions/ -->
