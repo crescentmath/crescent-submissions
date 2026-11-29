@@ -15,7 +15,7 @@ const t = (name, ok, detail = '') => { (ok ? pass++ : fail++); console.log(`${ok
 
 const ids = new Set(['FC-ERDOS-10', 'EQ-2-5']);
 const SHA = 'a'.repeat(40);
-const good = { schema: 'cairn-submission/1', problem: 'FC-ERDOS-10', verifier: 'lean', contributor: 'tester', claimed_tier: 'containment', repository: 'owner/repo', commit: SHA, ai_assistance: 'none', license: 'CC-BY-4.0', created: '2026-11-24' };
+const good = { schema: 'crescent-submission/1', problem: 'FC-ERDOS-10', verifier: 'lean', contributor: 'tester', claimed_tier: 'containment', repository: 'owner/repo', commit: SHA, ai_assistance: 'none', license: 'CC-BY-4.0', created: '2026-11-24' };
 const dir = { problem: 'FC-ERDOS-10', name: 'tester-01' };
 const v = (m, d = dir) => validate(m, { problemIds: ids, dir: d });
 
@@ -57,7 +57,7 @@ t('registry outage is reported as transient, not as "not found"', (await resolve
 t('malformed input never reaches the network', (await resolvePalomar({ repository: 'x', commit: 'y' }, async () => { throw new Error('network touched'); })).found === false);
 
 // ---- intake end to end (offline, injected lookups)
-const tmp = mkdtempSync(join(tmpdir(), 'cairn-intake-'));
+const tmp = mkdtempSync(join(tmpdir(), 'crescent-intake-'));
 mkdirSync(join(tmp, 'FC-ERDOS-10', 'tester-01'), { recursive: true });
 writeFileSync(join(tmp, 'FC-ERDOS-10', 'tester-01', 'manifest.json'), JSON.stringify(good));
 const one = await checkOne({ dir, manifestPath: join(tmp, 'FC-ERDOS-10', 'tester-01', 'manifest.json'), problemIds: ids, offline: false, deps: { commitExists: async () => true, resolvePalomar: async () => found } });
@@ -110,7 +110,7 @@ t('lint control: an unpinned action would be caught', !/@[0-9a-f]{40}$/.test('ac
 import { verifyCitation, urlProblem, htmlToText, norm } from '../lib/citation.mjs';
 import { toRecord } from '../ingest.mjs';
 const units = new Set(['WU-PRIOR_ART-FC-ERDOS-10', 'WU-ATTEMPT-FC-ERDOS-10', 'WU-STATEMENT_READ-FC-ERDOS-10']);
-const base = { schema: 'cairn-submission/1', contributor: 'tester', ai_assistance: 'none', license: 'CC-BY-4.0', created: '2026-11-24' };
+const base = { schema: 'crescent-submission/1', contributor: 'tester', ai_assistance: 'none', license: 'CC-BY-4.0', created: '2026-11-24' };
 const QUOTE = 'Mono-monostaticity is therefore intrinsically multi-harmonic.';
 const attempt = { ...base, kind: 'attempt', unit: 'WU-ATTEMPT-FC-ERDOS-10', outcome: 'dead_end', failed_attempts: 'Tried a sieve argument; the error term was too large.', harness: { id: 'HX-LEAN-PACK', version: '0.1.0' }, budget: { tokens: 120000, minutes: 40, model_class: 'frontier_hosted' } };
 const prior = { ...base, kind: 'prior_art', unit: 'WU-PRIOR_ART-FC-ERDOS-10', finding: 'found', coverage: { sources: ['arXiv'], queries: ['primes and powers of two'] }, citations: [{ url: 'https://example.org/a', quote: QUOTE, claim: 'x' }] };
@@ -158,7 +158,7 @@ t('citation: htmlToText drops markup but keeps text', htmlToText('<b>a</b> &amp;
 t('citation: norm is case-insensitive', norm('ABC  def') === norm('abc DEF'));
 
 // ---- intake and ingest for the new kinds
-const tmp2 = mkdtempSync(join(tmpdir(), 'cairn-kinds-'));
+const tmp2 = mkdtempSync(join(tmpdir(), 'crescent-kinds-'));
 mkdirSync(join(tmp2, 'WU-PRIOR_ART-FC-ERDOS-10', 'tester-01'), { recursive: true });
 writeFileSync(join(tmp2, 'WU-PRIOR_ART-FC-ERDOS-10', 'tester-01', 'manifest.json'), JSON.stringify(prior));
 const pDir = { problem: 'WU-PRIOR_ART-FC-ERDOS-10', name: 'tester-01' };
@@ -179,7 +179,7 @@ if (LIVE) {
   t('LIVE the real entry reports status registered and a trust level', a.found && a.match.status === 'registered' && !!a.match.trust);
   const b = await resolvePalomar({ ...REAL, commit: 'c'.repeat(40) });
   t('LIVE the same repository at a different commit does not resolve', b.found === false && /exact commit/.test(b.reason), JSON.stringify(b).slice(0, 200));
-  const c = await resolvePalomar({ repository: 'nobody-cairn-test/none', commit: REAL.commit });
+  const c = await resolvePalomar({ repository: 'nobody-crescent-test/none', commit: REAL.commit });
   t('LIVE an unregistered repository does not resolve', c.found === false);
   const d = await resolvePalomar({ repository: 'someone-else/other', commit: REAL.commit, palomarId: 'PALOMAR-2026-11-23-000012' });
   t('LIVE a real id used as a hint cannot vouch for a different repository', d.found === false);

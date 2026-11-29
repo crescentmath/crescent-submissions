@@ -1,5 +1,5 @@
 // palomar.mjs: ask the public Palomar registry whether a repository at a commit is a registered, machine-checked result.
-// Cairn never runs Lean. It reads the registry's public JSON (CC0, per https://palomar-registry.org/llms.txt) and trusts
+// Crescent never runs Lean. It reads the registry's public JSON (CC0, per https://palomar-registry.org/llms.txt) and trusts
 // nothing the contributor wrote about it: the claim is re-derived from the registry's own record.
 //
 // Endpoints used (all GET, no auth), shapes read on 2026-11-24:
@@ -11,7 +11,7 @@
 export const DATA = 'https://data.palomar-registry.org';
 
 export async function defaultFetch(url) {
-  const res = await fetch(url, { headers: { 'user-agent': 'cairn-intake/0.1', accept: 'application/json' } });
+  const res = await fetch(url, { headers: { 'user-agent': 'crescent-intake/0.1', accept: 'application/json' } });
   if (res.status === 404) return { ok: false, status: 404, json: null };
   if (!res.ok) return { ok: false, status: res.status, json: null };
   return { ok: true, status: res.status, json: await res.json() };

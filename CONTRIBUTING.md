@@ -1,4 +1,4 @@
-# Contributing to Cairn
+# Contributing to Crescent
 
 You bring your own AI session and your own account. Nothing is pooled, and no keys or sign-ins are shared.
 

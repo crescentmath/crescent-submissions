@@ -1,9 +1,9 @@
 {
-  "name": "cairn-submissions",
+  "name": "crescent-submissions",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Intake for Cairn submissions. Reads manifests as data and asks the Palomar registry. Runs no contributor code.",
+  "description": "Intake for Crescent submissions. Reads manifests as data and asks the Palomar registry. Runs no contributor code.",
   "engines": {
     "node": ">=20"
   },

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// intake-check.mjs: the check that runs on a pull request to the Cairn submissions repo.
+// intake-check.mjs: the check that runs on a pull request to the Crescent submissions repo.
 // It reads manifests as DATA. It never executes, builds or imports anything a contributor wrote.
 //   node pipeline/intake-check.mjs --problems <problems.json> [--units <work-units.json>] [--submissions submissions] [--out results] [--offline]
 import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync, existsSync, appendFileSync } from 'node:fs';
@@ -13,7 +13,7 @@ const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > -1 
 const OFFLINE = process.argv.includes('--offline');
 
 async function commitExists(repository, commit) {
-  const headers = { 'user-agent': 'cairn-intake/0.1', accept: 'application/vnd.github+json' };
+  const headers = { 'user-agent': 'crescent-intake/0.1', accept: 'application/vnd.github+json' };
   if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
   const res = await fetch(`https://api.github.com/repos/${repository}/commits/${commit}`, { headers });
   if (res.status === 200) return true;
@@ -66,7 +66,7 @@ async function main() {
     writeFileSync(join(outDir, `${f.dir.problem}__${f.dir.name}.json`), JSON.stringify(r, null, 2) + '\n');
     rows.push(r);
   }
-  const md = ['## Cairn intake', '', `${rows.length} submission(s) checked${OFFLINE ? ' (offline: registry, GitHub and citation lookups skipped)' : ''}. No contributor code was executed.`, '',
+  const md = ['## Crescent intake', '', `${rows.length} submission(s) checked${OFFLINE ? ' (offline: registry, GitHub and citation lookups skipped)' : ''}. No contributor code was executed.`, '',
     '| Submission | Kind | Result | Tier | Notes |', '|---|---|---|---|---|',
     ...rows.map((r) => `| ${r.id} | ${r.kind || '-'} | ${r.status} | ${r.derived && r.derived.tier ? r.derived.tier : '-'} | ${(r.problems.length ? r.problems : r.derived ? r.derived.notes : []).join('; ').replace(/\|/g, '/')} |`), '',
     ...rows.filter((r) => r.status === 'invalid').flatMap((r) => [`### Fix needed: ${r.id}`, '', ...(r.problems.length ? r.problems : ['The manifest could not be read.']).map((p) => `- ${p}`), '']),

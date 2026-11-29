@@ -10,7 +10,7 @@ Example manifest (Lean family):
 
 ```json
 {
-  "schema": "cairn-submission/1",
+  "schema": "crescent-submission/1",
   "problem": "FC-ERDOS-10",
   "verifier": "lean",
   "contributor": "your-handle",
