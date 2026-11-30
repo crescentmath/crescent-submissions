@@ -1,0 +1,25 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "attempt",
+  "unit": "WU-ATTEMPT-FC-ERDOS-10",
+  "outcome": "no_progress",
+  "failed_attempts": "MAINTAINER-RUN seed attempt on Erdos problem 10 (is there a k such that every large n is a prime plus at most k powers of 2), using HX-LEAN-PACK 0.1.0 from the site's session kit. It did NOT produce a proof, a Lean file, or a candidate result, and no part of the formal statement was proved. What was tried: (1) Read the pinned Lean statement (erdos_10 in FormalConjectures/ErdosProblems/10.lean at 86a2f58a4d). It reads as the informal question: exists k, eventually every n is p + a multiset of at most k powers of 2. No fidelity problem found, but this is a quick read, not a fidelity review. (2) Reduced the quantity: the fewest powers of 2 needed to write m is its binary digit count, since two equal powers merge into one, so the least k for n is the minimum over primes p<=n of popcount(n-p). (3) Computed that minimum for every n from 2 to 300000 with a short script (e10_probe2.py, run 2026-11-29): it never exceeds 3 in that range. Counts by least k: 0:25997, 1:142583, 2:123994, 3:7425 (n=906 is the least that needs 3). This is a finite observation; it says nothing about large n, so it is not evidence for or against the statement. (4) Considered routes to an all-large-n bound: the only result on record that the Lean file lists is Gallagher's density statement, that for every epsilon some k(epsilon) gives lower density at least 1-epsilon, which does not give every large n. I found no way to close the gap from density to every large n, and I did not try to formalize anything: there is no Lean toolchain in this environment, so nothing was compiled and nothing was submitted to Palomar. Why it failed: the question is open, the one approach I could run was a finite computation, and no further step I could justify turned it into a proof. A 1,000,000 range was started and stopped for time, so it is not reported. This attempt did not search the literature beyond what the Lean file cites.",
+  "harness": {
+    "id": "HX-LEAN-PACK",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 35000,
+    "minutes": 12,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "ai_assisted",
+  "contributor": "crescent-maintainer",
+  "ai_assistance": "MAINTAINER-RUN seed attempt, AI-assisted. Claude (Sonnet 5.5, claude-sonnet-5-5) in Claude Code did the reading, the computation and the write-up at the maintainer's request. The budget is the model's own rough estimate, not a metered count (the environment does not report tokens used); minutes are wall clock from the first command of the attempt to the manifest. It was held to the Small cap (60,000 tokens, 30 minutes) even though this unit's listed cap is Large (300,000 tokens, 120 minutes).",
+  "limits": "A logged failure. Not solved, not proved, not new. No Lean was run. Filed against Erdos 10 because the registry has no attempt task for Erdos 3, the featured problem.",
+  "license": "CC-BY-4.0",
+  "created": "2026-11-29",
+  "files": [
+    "e10_probe2.py"
+  ]
+}
