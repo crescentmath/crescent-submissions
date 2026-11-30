@@ -1,0 +1,52 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-9",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://www.erdosproblems.com/9 (the problem's own page, read 2026-11-29)",
+      "FormalConjectures/ErdosProblems/9.lean at formal-conjectures commit 86a2f58a4d (read 2026-11-29)",
+      "arXiv API title and abstract search (export.arxiv.org), two queries, returned nothing on this problem"
+    ],
+    "queries": [
+      "arXiv: all:\"powers of 2\" AND all:prime AND all:Crocker (one unrelated result)",
+      "arXiv: all:\"not of the form\" AND all:\"two powers of 2\" (no results)"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/9",
+      "quote": "Is the upper density of $A$ positive?",
+      "claim": "The problem page asks whether the upper density of the set A of odd integers not of the form p+2^k+2^l is positive."
+    },
+    {
+      "url": "https://www.erdosproblems.com/9",
+      "quote": "Crocker [Cr71] proved that there are infinitely many odd integers not of this form",
+      "claim": "The page attributes to Crocker (cited as [Cr71]) a proof that the set is infinite."
+    },
+    {
+      "url": "https://www.erdosproblems.com/9",
+      "quote": "Pan [Pa11] improved this to $\\gg_\\epsilon N^{1-\\epsilon}$ for any $\\epsilon>0$.",
+      "claim": "The page attributes to Pan (cited as [Pa11]) a lower bound on the count of such integers up to N of order N^(1-epsilon), which is weaker than positive upper density."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/9.lean",
+      "quote": "Is the upper density of the set of odd numbers that cannot be expressed as a prime plus two powers of 2 positive?",
+      "claim": "The Lean file states the same question as a theorem and tags it as research open."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/9.lean",
+      "quote": "Erdős credits Schinzel with proving that there are infinitely many odd integers not of this form, but gives no reference.",
+      "claim": "The Lean file's comment records an attribution of the infinitude result to Schinzel in the work cited as [Er77c], without a reference."
+    }
+  ],
+  "harness": { "id": "HX-PRIOR-ART", "version": "0.1.0" },
+  "budget": { "tokens": 40000, "minutes": 15, "model_class": "frontier_hosted" },
+  "autonomy": "ai_assisted",
+  "contributor": "crescent-maintainer",
+  "ai_assistance": "MAINTAINER-RUN seed submission, AI-assisted. Claude (Sonnet 5.5) running in Claude Code fetched the pages, chose the quotes and wrote the manifest at the maintainer's request. The budget figures are the model's own rough estimate, not a metered count. The quotes were checked by pipeline/intake-check.mjs.",
+  "limits": "Reports what pages say. It does not judge whether Crocker's or Pan's results are correct and it did not read either paper; it only reads what the problem page says about them. The coverage is small: two web pages and two arXiv title searches. None of this shows that nothing further exists. Not a solution and not new.",
+  "license": "CC-BY-4.0",
+  "created": "2026-11-29"
+}
