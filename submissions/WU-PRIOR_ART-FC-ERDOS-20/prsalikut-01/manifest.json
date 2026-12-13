@@ -1,0 +1,77 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-20",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-20/",
+      "https://www.erdosproblems.com/20",
+      "https://www.erdosproblems.com/forum/thread/20",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/20.lean",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/86a2f58a4d/FormalConjectures/ErdosProblems/20.lean (identical to main)",
+      "https://arxiv.org/abs/1908.08483",
+      "https://arxiv.org/abs/1909.04774",
+      "https://arxiv.org/abs/2009.09327",
+      "https://arxiv.org/abs/2609.18995",
+      "https://en.wikipedia.org/wiki/Sunflower_(mathematics) (downloaded, not read or cited)"
+    ],
+    "queries": [
+      "No keyword search engine or arXiv API query was run; sources were reached by direct URL and by following references on erdosproblems.com/20 and its forum thread",
+      "grep for arxiv links in erdosproblems.com/20 page source: none; in forum thread source: one (arXiv 2609.18995)",
+      "diff of 20.lean at main vs commit 86a2f58a4d: no difference",
+      "Not searched: Google Scholar, MathSciNet, zbMATH, arXiv full-text search, the papers FKNP19, Ko97, KRT99, Alon-Shpilka-Umans, the Hu and Stoeckl expositions, forum comments beyond the first few"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/20",
+      "quote": "for a long time until Alweiss, Lovett, Wu, and Zhang",
+      "claim": "The erdosproblems.com page for Problem 20 describes the earlier bound as standing for a long time until a 2020 paper of Alweiss, Lovett, Wu and Zhang; the page lists the problem as open with a current record bound that is not of the conjectured exponential form."
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.08483",
+      "quote": "The famous sunflower conjecture states that the bound on the number of sets can be improved to",
+      "claim": "Alweiss, Lovett, Wu and Zhang state the sunflower conjecture (the same question as FC-ERDOS-20) and their abstract reports an improved, but not exponential, upper bound: a weaker related result."
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.04774",
+      "quote": "We simplify a recent result of Alweiss, Lovett, Wu and Zhang that gives an upper bound on the size of every family of sets of size",
+      "claim": "Rao's abstract reports a simplified proof of the Alweiss-Lovett-Wu-Zhang upper bound for sunflower-free families: related partial work, not the conjectured bound."
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.09327",
+      "quote": "In this short note we record that r=O(p log k) suffices, by using a minor variant of the probabilistic part of these recent proofs.",
+      "claim": "Bell, Chueluecha and Warnke's abstract reports the bound r=O(p log k) (set size k, p petals), which still grows with the set size, so it is weaker than the constant-base bound asked for."
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.18995",
+      "quote": "We prove this conjecture for families of bounded VC-dimension.",
+      "claim": "The abstract of arXiv:2609.18995 (Ge, Wang, Xu, Zhao per the forum thread) claims the sunflower conjecture for the restricted class of families of bounded VC-dimension: a special case, not the full statement."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/20",
+      "quote": "This conjecture has been proved for families of bounded VC-dimension in",
+      "claim": "A forum comment on the Problem 20 thread (17 Sep 2026) points to the bounded VC-dimension paper as a restricted-case result."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/20.lean",
+      "quote": "proved the factorial upper bound for the",
+      "claim": "The Lean file (main branch; byte-identical to pinned commit 86a2f58a4d) tags erdos_20 as 'research open' and records only the Erdos-Rado factorial upper bound as a solved variant."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 82928,
+    "minutes": 1,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with the Read and Bash tools (curl, grep, diff, Python) and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

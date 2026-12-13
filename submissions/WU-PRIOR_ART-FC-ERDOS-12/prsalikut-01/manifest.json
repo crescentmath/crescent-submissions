@@ -1,0 +1,81 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-12",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-12/ (statement page)",
+      "https://www.erdosproblems.com/12",
+      "https://www.erdosproblems.com/forum/thread/12 (discussion thread; first ~16k characters of text read)",
+      "https://www.erdosproblems.com/13 (finite version; read, not cited)",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/12.lean",
+      "https://arxiv.org/abs/1609.07935",
+      "https://arxiv.org/abs/2301.07065",
+      "arXiv API export.arxiv.org/api/query (all queries returned empty bodies / HTTP 429; no results obtained)",
+      "arXiv website search arxiv.org/search (searchtype=all)"
+    ],
+    "queries": [
+      "arXiv API: all:\"Erdos\" AND all:\"divides\" AND all:\"b+c\" (empty response)",
+      "arXiv API: abs:\"Erdős\" AND abs:\"Sárközy\" AND abs:divisibility AND abs:sum (empty response)",
+      "arXiv API: all:\"erdosproblems.com/12\" OR all:\"Erdos Problem 12\" (empty response)",
+      "arXiv API: au:Elsholtz AND au:Planitzer (empty response, twice)",
+      "arXiv API: all:\"Erdos\" AND all:\"Sarkozy\" AND all:\"property P\" (empty response)",
+      "arXiv API: abs:\"divides\" AND abs:\"Erdős\" AND abs:\"Sárközy\" (empty response)",
+      "arXiv API: all:Sarkozy AND all:divides AND all:sum (HTTP 429)",
+      "arXiv search: \"Property P\" Erdős Sárközy divides sum (2 results: 2301.07065, 1609.07935)",
+      "arXiv search: \"Erdős Problem 12\" (no results)"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/12",
+      "quote": "DeepMind has provided a construction that shows the answer to the second question is no (and hence the answer to the first question is yes).",
+      "claim": "The erdosproblems.com page for Problem 12 reports that the first two of its three questions (the liminf N^{1/2} question and the N^{1-c} question) have been answered by a construction; these are not the reciprocal-sum question that FC-ERDOS-12 pins."
+    },
+    {
+      "url": "https://www.erdosproblems.com/12",
+      "quote": "It is unknown whether there exists such an",
+      "claim": "The erdosproblems.com page (last edited 08 April 2026 per the page) states that existence of such a set A with divergent reciprocal sum is unknown, i.e. the third question, which is the FC-ERDOS-12 statement, is reported there as unresolved."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/12",
+      "quote": "The first question is resolved in the affirmative, whereas the second question is resolved in the negative.",
+      "claim": "A comment in the Problem 12 discussion thread reports Lean proofs for parts (i) and (ii) only; the thread reports no resolution of the reciprocal-sum part."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/12",
+      "quote": "one has to go beyond congruence conditions on blocks to construct these sets",
+      "claim": "A thread comment (signed TerenceTao, April 2026) discusses the third question directly, arguing that block congruence constructions seem unable to make the reciprocal sum diverge; this is heuristic discussion, not a claimed resolution."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/12.lean",
+      "quote": "@[category research open, question, AMS 11]",
+      "claim": "In the Lean file (main branch as downloaded 2026-12-13) this attribute, which occurs once, tags theorem erdos_12.parts.iii (the summability statement) as research open, while parts i and ii carry 'research solved' tags."
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.07935",
+      "quote": "This improves on an example given by Erdős and Sárközy with a lower bound on the counting function of order",
+      "claim": "arXiv abstract of 'On Erdős and Sárközy's sequences with Property P' (cited on erdosproblems.com/12 as Elsholtz and Planitzer): a related partial result constructing an infinite Property P set with a larger counting function; it does not address the reciprocal sum."
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.07065",
+      "quote": "In the paper, it was stated that the authors believed, but could not prove, that a subset",
+      "claim": "arXiv abstract (author listed as Benjamin Bedert) on the finite variant of the same Erdős–Sárközy property (erdosproblems.com/13): a close variant for subsets of [n], where the abstract says the problem is resolved for n sufficiently large; not the infinite reciprocal-sum question."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 92894,
+    "minutes": 3,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with the Bash tool (curl, Python) and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

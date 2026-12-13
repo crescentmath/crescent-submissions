@@ -1,0 +1,72 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-17",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-17/",
+      "https://www.erdosproblems.com/17",
+      "https://www.erdosproblems.com/forum/thread/17",
+      "raw.githubusercontent.com formal-conjectures 17.lean (main and 86a2f58a4d; identical)",
+      "https://oeis.org/A038133",
+      "https://en.wikipedia.org/wiki/Cluster_prime",
+      "https://arxiv.org/search/ (all fields)",
+      "https://arxiv.org/a/elsholtz_c_1 (Not Found)",
+      "https://api.crossref.org/works (found DOI 10.4064/aa109-3-6)",
+      "https://doi.org/10.4064/aa109-3-6 (empty response, not cited)",
+      "impan.pl Acta Arithmetica page guess (wrong article, not cited)"
+    ],
+    "queries": [
+      "arXiv search all fields: \"cluster primes\" (1 result, unrelated astrophysics paper)",
+      "Crossref: Elsholtz On cluster primes Acta Arithmetica",
+      "Not searched: MathSciNet, zbMATH, Google Scholar, citing papers of BES99/El03, Guy UPINT C1 text, the BES99 and El03 papers themselves, arXiv API"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/17",
+      "quote": "These are called cluster primes.",
+      "claim": "erdosproblems.com/17 concerns the same objects as the Lean statement (cluster primes) and cites upper bounds by Blecksmith-Erdős-Selfridge and Elsholtz; the downloaded page lists zero proof claims and the Lean file tags it 'research open'."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/17.lean",
+      "quote": "[El03] Elsholtz, Christian, On cluster primes. Acta Arith. (2003), 281--284.",
+      "claim": "The Lean file (main branch, identical to pinned commit 86a2f58a4d) records Elsholtz's 2003 upper bound as a variant tagged 'research solved' while the main theorem erdos_17 is tagged 'research open'."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/17.lean",
+      "quote": "In 1999 Blecksmith, Erdős, and Selfridge [BES99] proved the upper bound",
+      "claim": "The Lean file attributes an upper bound on the cluster prime counting function to Blecksmith, Erdős and Selfridge (Amer. Math. Monthly 1999)."
+    },
+    {
+      "url": "https://oeis.org/A038133",
+      "quote": "asks if there are infinitely many primes p such that every even number",
+      "claim": "OEIS A038133 (primes that are not cluster primes) records the same question as asked by Erdős and references Guy's Unsolved Problems in Number Theory, section C1."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cluster_prime",
+      "quote": "It is not known if there are infinitely many cluster primes.",
+      "claim": "Wikipedia (secondary source) describes the infinitude of cluster primes as not known."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/17",
+      "quote": "Obviously related to the question of which numbers can be written as difference of primes.",
+      "claim": "The only forum comment (Aug 2025) relates the problem to which even numbers are differences of primes; no resolution is claimed in the thread."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 86836,
+    "minutes": 1,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with Bash (curl, grep), Read and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

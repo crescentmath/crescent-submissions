@@ -1,0 +1,79 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-11",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-11/",
+      "https://www.erdosproblems.com/11",
+      "https://www.erdosproblems.com/forum/thread/11",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/11.lean",
+      "https://arxiv.org/abs/2411.01964",
+      "https://arxiv.org/search/ (HTML search)",
+      "http://export.arxiv.org/api/query (all queries returned empty body or HTTP 429; no results obtained)",
+      "https://api.crossref.org/works",
+      "https://link.springer.com/article/10.1023/A:1009786614584",
+      "https://oeis.org/A377587 (read, not cited)",
+      "https://arxiv.org/a/hercher_c_1 (HTTP 404)",
+      "Read but not cited, because the repository checker could not find the quote on the page: https://link.springer.com/article/10.1023/A:1009786614584"
+    ],
+    "queries": [
+      "arXiv API: all:\"squarefree\" AND all:\"power of 2\" AND all:odd (empty/429)",
+      "arXiv API: all:\"sum of a squarefree number and a power of\" (empty/429)",
+      "arXiv API: au:Hercher AND all:squarefree (429)",
+      "arXiv API: au:Granville AND au:Soundararajan AND all:squarefree (empty/429)",
+      "arXiv API: all:\"squarefree number and a power of\" (empty/429)",
+      "arXiv API: all:Wieferich AND all:squarefree AND all:\"power of two\" (empty/429)",
+      "arXiv HTML search: Hercher squarefree power of two (1 result: 2411.01964)",
+      "Crossref: Hercher squarefree power of two odd integers (no relevant hit in top 5)",
+      "Crossref: Granville Soundararajan binary additive problem of Erdos order of 2 mod p^2 (found DOI 10.1023/A:1009786614584)"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://arxiv.org/abs/2411.01964",
+      "quote": "Erdos conjectured that every odd number greater than one can be expressed as the sum of a squarefree number and a power of two. Subsequently, Odlyzko and McCranie provided numerical verification of this conjecture up to",
+      "claim": "Hercher's arXiv abstract (2411.01964) states the conjecture in the every-odd-n>1 form and reports earlier numerical verifications by Odlyzko and McCranie."
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.01964",
+      "quote": "In this paper, we extend the verification to all odd integers up to",
+      "claim": "The same abstract reports an extended numerical verification (the abstract gives the bound 2^50); this is a finite computational check, not a resolution of the statement for all large odd n."
+    },
+    {
+      "url": "https://www.erdosproblems.com/11",
+      "quote": "Erdős thought that proving this with two powers of 2 is perhaps easy, and could prove that it is true (with a single power of two) for almost all",
+      "claim": "The erdosproblems.com entry records that Erdős could prove the single-power-of-two statement for almost all n, and regarded the two-powers variant as perhaps easy; the entry lists the problem as open."
+    },
+    {
+      "url": "https://www.erdosproblems.com/11",
+      "quote": "has verified this is true for all odd integers up to",
+      "claim": "The erdosproblems.com entry attributes to Hercher [He24b] a verification for all odd integers up to a finite bound."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/11",
+      "quote": "Granville and Soundararajan are only able to prove that almost all integers",
+      "claim": "A forum comment by Thomas Bloom (25 Jan 2026) describes the Granville-Soundararajan results as conditional almost-all statements, and disputes a conditional reduction posted earlier in the thread."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/11.lean",
+      "quote": "a single exception would refute it.",
+      "claim": "The Lean file distinguishes the main 'large odd n' statement (tagged research open) from the stronger every-odd-n>1 variant used in earlier versions of the problem page and in [GrSo98]."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 87303,
+    "minutes": 3,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with the Bash tool (curl, grep, Python) and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

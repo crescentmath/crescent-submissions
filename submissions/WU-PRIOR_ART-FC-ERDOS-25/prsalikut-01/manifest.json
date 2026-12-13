@@ -1,0 +1,82 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-25",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-25/",
+      "https://www.erdosproblems.com/25",
+      "https://www.erdosproblems.com/forum/thread/25",
+      "https://www.erdosproblems.com/486",
+      "https://www.erdosproblems.com/forum/thread/486",
+      "https://www.erdosproblems.com/281",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/25.lean",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/86a2f58a4d/FormalConjectures/ErdosProblems/25.lean (identical to main)",
+      "https://export.arxiv.org/api/query (empty response)",
+      "https://arxiv.org/a/tenenbaum_g_1 (no relevant listing returned)"
+    ],
+    "queries": [
+      "arXiv API: all:\"logarithmic density\" AND all:\"sets of multiples\" (empty response, 0 bytes)",
+      "arXiv author listing tenenbaum_g_1, scanned for density/multiples/Behrend/congruence (no matches)",
+      "erdosproblems.com pages 25, 486, 281 and forum threads 25, 486 read in full",
+      "Not read: linked PDFs (ulam.ai/research/erdos25.pdf; github.com/ShouqiaoW/erdos 486/paper.pdf), the linked ChatGPT share, Erdos original sources [Er95], [Er61], [Er80], MathSciNet, zbMATH, Google Scholar"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/25",
+      "quote": "Must the logarithmic density of",
+      "claim": "erdosproblems.com/25 states the problem as a question about existence of logarithmic density and lists it without a recorded resolution (page shows 'Proof claims (0)' at download time)."
+    },
+    {
+      "url": "https://www.erdosproblems.com/25",
+      "quote": "This is a special case of",
+      "claim": "The erdosproblems.com/25 page describes Problem 25 as a special case of another listed problem (486)."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/25.lean",
+      "quote": "@[category research open, question, AMS 11]",
+      "claim": "The Lean statement on the main branch is tagged 'research open'; the main-branch file was byte-identical to the file at pinned commit 86a2f58a4d when downloaded."
+    },
+    {
+      "url": "https://www.erdosproblems.com/486",
+      "quote": "proved that the answer is yes when",
+      "claim": "Page for the generalisation (486) attributes to Davenport and Erdos [DaEr36] a positive answer in the case where every excluded residue set is {0} (the sets-of-multiples case), a special case related to Problem 25."
+    },
+    {
+      "url": "https://www.erdosproblems.com/486",
+      "quote": "claims a negative answer, constructing such an",
+      "claim": "Page for the generalisation (486) links a paper that claims a negative answer to 486; this concerns the general problem with arbitrary residue sets, and the page text does not say whether it covers the single-residue case of Problem 25."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/25",
+      "quote": "managed to get 2 unconditional proofs for special cases and then a general strategy with identified obstacles (quotient sieves)",
+      "claim": "A forum commenter (19 Mar 2026) reports an LLM-assisted note claiming proofs of special cases of Problem 25 plus a strategy with identified obstacles, not a full resolution."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/25",
+      "quote": "Gerard Tenenbaum is interested in this problem and would be delighted to exchange ideas about it.",
+      "claim": "A forum comment (18 Jan 2026) records that Tenenbaum is interested in the problem, indicating it was regarded as unresolved at that date."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/486",
+      "quote": "without this condition one can easily create sparse congruence conditions that occasionally disrupt the logarithmic density and provide a cheap negative answer to the question as currently stated",
+      "claim": "Forum comment on 486 says that without the threshold condition (n < n_i exemption, which Problem 25's statement includes) a negative answer is easy; relevant to checking the formal statement keeps the threshold."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 84576,
+    "minutes": 1,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with the Bash tool (curl, grep, diff), the Read tool and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}
