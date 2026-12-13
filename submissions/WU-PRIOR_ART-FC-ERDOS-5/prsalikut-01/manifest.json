@@ -1,0 +1,82 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-5",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-5/",
+      "https://www.erdosproblems.com/5",
+      "https://www.erdosproblems.com/forum/thread/5",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/5.lean",
+      "arXiv API (export.arxiv.org/api/query) - returned empty responses (0 bytes) for all queries",
+      "arXiv listing search (arxiv.org/search)",
+      "https://arxiv.org/abs/1404.5094",
+      "https://arxiv.org/abs/1811.03008",
+      "https://arxiv.org/abs/1510.04577",
+      "https://arxiv.org/abs/1510.08054",
+      "https://arxiv.org/abs/1305.6289",
+      "https://arxiv.org/abs/0710.2728 (fetched; turned out to be Primes in Tuples II, not cited)",
+      "https://arxiv.org/abs/1802.05939 (guessed id, unrelated paper, not cited)"
+    ],
+    "queries": [
+      "arXiv API: all:\"limit points\" AND all:\"normalized prime gaps\" (empty response)",
+      "arXiv API: ti:\"prime gaps\" AND abs:\"limit points\" (empty response)",
+      "arXiv API: au:Pintz AND ti:Polignac (empty response)",
+      "arXiv API: all:\"normalized prime gaps\" (empty response)",
+      "arXiv API: ti:\"normalized prime gaps\" (empty response)",
+      "arxiv.org/search: \"normalized prime gaps\" (5 results: 2607.08712, 1811.03008, 1510.08054, 1510.04577, 1404.5094)"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/5",
+      "quote": "Although this conjecture remains unproven, a lot is known about",
+      "claim": "The erdosproblems.com entry describes the conjecture as unproven while listing known partial results."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/5",
+      "quote": "I believe it is still open, yes. I think the only explicit numbers known to be in",
+      "claim": "A forum reply on the problem thread says the case C=1 is believed still open and that only two explicit elements of the limit point set are known."
+    },
+    {
+      "url": "https://arxiv.org/abs/1404.5094",
+      "quote": "of normalized differences between consecutive primes. We show that for",
+      "claim": "Banks, Freiberg and Maynard's abstract states a result on the limit points of normalized consecutive prime differences (a partial result: some difference among any nine reals is a limit point)."
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.03008",
+      "quote": "We show that at least 1/3 of positive real numbers are in the set of limit points of normalized prime gaps.",
+      "claim": "Merikoski's abstract states that at least 1/3 of positive reals are limit points of normalized prime gaps (a weaker statement than all C>=0)."
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.03008",
+      "quote": "that is, gaps between limit points are bounded by an absolute constant.",
+      "claim": "Merikoski's abstract also states that gaps between limit points are bounded by an absolute constant."
+    },
+    {
+      "url": "https://arxiv.org/abs/1510.04577",
+      "quote": "The first and until now only concrete known element of J was proved to be the number zero in the work of Goldston, Yildirim and the present author.",
+      "claim": "Pintz's abstract states that zero was, at the time of writing, the only concrete known element of the set of limit points."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/5.lean",
+      "quote": "@[category research open, question, AMS 11]",
+      "claim": "The Lean file carries the attribute 'category research open' (it appears on the main statement erdos_5 and on two variants)."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 90193,
+    "minutes": 2,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with the Bash tool (curl) and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

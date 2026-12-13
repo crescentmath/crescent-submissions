@@ -1,0 +1,77 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-19",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-19/",
+      "https://www.erdosproblems.com/19",
+      "https://www.erdosproblems.com/forum/thread/19",
+      "raw.githubusercontent.com formal-conjectures ErdosProblems/19.lean at main and at 86a2f58a4d (diffed: main adds KPS23/RoAl14 references and a le_ten variant)",
+      "https://arxiv.org/abs/2101.04698",
+      "https://annals.math.princeton.edu/2023/198-2/p02",
+      "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SAT.2023.13"
+    ],
+    "queries": [
+      "No keyword search engine or arXiv API query was run; sources were reached by following references on erdosproblems.com/19 and in the Lean file (KKKMO21 arXiv:2101.04698, KPS23 LIPIcs.SAT.2023.13)",
+      "Not downloaded: Hindman 1981, Kahn 1992, Romero-Alonso-Pecina 2014, arXiv:2110.06181, zbMATH/MathSciNet, Google Scholar, post-2023 literature on closing the finite remainder"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/19",
+      "quote": "have proved the answer is yes for all sufficiently large",
+      "claim": "The problem page reports that Kang, Kelly, Kuhn, Methuku and Osthus [KKKMO21] settled the question affirmatively for all sufficiently large n (not for every n)."
+    },
+    {
+      "url": "https://www.erdosproblems.com/19",
+      "quote": "proved the conjecture for",
+      "claim": "The problem page reports Hindman [Hi81] established the conjecture for small n (n<10 per the page)."
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.04698",
+      "quote": "In this paper, we prove this conjecture for every large",
+      "claim": "arXiv abstract of Kang-Kelly-Kuhn-Methuku-Osthus states the Erdos-Faber-Lovasz conjecture (hypergraph chromatic-index form) is proved for every large n."
+    },
+    {
+      "url": "https://annals.math.princeton.edu/2023/198-2/p02",
+      "quote": "In this paper, we prove this conjecture for every large",
+      "claim": "The published Annals of Mathematics version (2023, vol. 198 no. 2) carries the same abstract: the conjecture is proved for every large n."
+    },
+    {
+      "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SAT.2023.13",
+      "quote": "A proof of the conjecture was recently announced, for all but a finite number of hypergraphs",
+      "claim": "Kirchweger-Peitl-Szeider (SAT 2023) describe the status: a proof for all but finitely many cases was announced, leaving a finite remainder; they study small cases with a SAT solver."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/19.lean",
+      "quote": "Romero and Alonso-Pecina [RoAl14] extended the",
+      "claim": "Main-branch Lean file (differs from pinned 86a2f58a4d) adds a docstring citing Romero and Alonso-Pecina for a small-n verification (n <= 12 per the file) and a le_ten variant; main theorem erdos_19 remains tagged research open."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/86a2f58a4d/FormalConjectures/ErdosProblems/19.lean",
+      "quote": "@[category research open, question, AMS 5]",
+      "claim": "Pinned Lean file tags the all-n statement erdos_19 as research open, with large-n and n<10 cases as separate 'research solved' variants."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/19",
+      "quote": "It has recently been proven to hold for all",
+      "claim": "Forum comment on the related Erdos-Furedi generalisation (pairwise intersections of at most k vertices): reported proven for all n above an absolute constant, citing arXiv:2110.06181."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 89878,
+    "minutes": 1,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with the Read and Bash tools (curl downloads) and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

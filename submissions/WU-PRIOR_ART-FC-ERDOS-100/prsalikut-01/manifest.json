@@ -1,0 +1,72 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-100",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-100/ (task statement)",
+      "https://www.erdosproblems.com/100",
+      "https://www.erdosproblems.com/forum/discuss/100",
+      "arXiv API (export.arxiv.org/api/query)",
+      "arXiv abstract pages 1011.4105, 2604.15305, 2611.25148",
+      "raw.githubusercontent.com google-deepmind/formal-conjectures ErdosProblems/100.lean (main)",
+      "general web search (one query)",
+      "NOT searched: MathSciNet, zbMATH, Google Scholar, citation graphs of Guth-Katz, the original Erdos papers, Kanold 1981, Piepmeyer's work, full text of arXiv 2604.15305, the Palomar registry entries named on the task page, the second forum comment in full"
+    ],
+    "queries": [
+      "arXiv API: all:\"distances differ\" OR all:\"separated distances\" OR all:\"well-separated distances\" (15 results; one relevant: 2604.15305)",
+      "arXiv API: abs:\"separated distances\" AND abs:Erdos (one result: 2604.15305)",
+      "arXiv API: abs:\"differ by at least\" AND abs:distances AND abs:diameter (results not relevant apart from 2604.15305)",
+      "arXiv API: all:\"separated distances\" AND cat:math.CO (nothing new)",
+      "arXiv API: abs:\"distinct distances\" AND abs:diameter AND abs:separated (one result, 2611.25148, on distinct distances in general position; not about this problem)",
+      "web search: Erdos problem 100 points plane distinct distances differ by at least 1 diameter Kanold Piepmeyer (no source resolving the planar statement found; returned Guth-Katz and an unrelated Piepmeyer paper on odd integral distances, not read)"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/100",
+      "quote": "The bounds on the distinct distance problem",
+      "claim": "The problem page says the Guth-Katz distinct distance bounds imply a lower bound on the diameter; the quote is the plain-text start of that sentence, the rest is split by link markup and formulas."
+    },
+    {
+      "url": "https://www.erdosproblems.com/100",
+      "quote": "Kanold proved the diameter is",
+      "claim": "The problem page attributes an earlier, weaker lower bound on the diameter (exponent 3/4) to Kanold."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/discuss/100",
+      "quote": "That case can be settled, and Piepmeyer's example turns out to be optimal.",
+      "claim": "A forum comment on the problem's discussion thread says the smallest-diameter question for nine points can be settled with Piepmeyer's example optimal; this concerns small n, not the asymptotic statement."
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.15305",
+      "quote": "and answer it in the negative by an explicit construction.",
+      "claim": "arXiv abstract (Boon Suan Ho, 'Counterexamples to a dimension-free variant of Erdos's diameter conjecture for separated distances') says a uniform-in-dimension variant, with dimension growing with n, is answered in the negative; this is a close variant, not the planar statement."
+    },
+    {
+      "url": "https://arxiv.org/abs/1011.4105",
+      "quote": "We follow the set-up of Elekes and Sharir which, in the spirit of the Erlangen program, allows us to study the problem in the group of rigid motions of the plane.",
+      "claim": "Primary source for the Guth-Katz distinct distances paper that erdosproblems.com/100 cites as implying the n/log n lower bound."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/100.lean",
+      "quote": "@[category research open, question, AMS 52]",
+      "claim": "The formal-conjectures Lean file tags the main statement erdos_100 as 'research open' (main branch as fetched 2026-12-13)."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 86715,
+    "minutes": 2,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with web search, curl and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

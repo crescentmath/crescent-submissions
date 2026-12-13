@@ -1,0 +1,85 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-9",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-9/",
+      "https://www.erdosproblems.com/9",
+      "https://www.erdosproblems.com/forum/thread/9",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/9.lean",
+      "https://raw.githubusercontent.com/linrock/math-proofs/de08009e59829727653bfa20b8d8f7ed1b1baf79/erdos-9/Solution.lean (downloaded, not cited)",
+      "https://arxiv.org/abs/0905.3809",
+      "https://msp.org/pjm/1971/36-1/p09.xhtml",
+      "https://oeis.org/A006286",
+      "arXiv API export.arxiv.org (all four queries returned HTTP 429 or an empty body; no results obtained)",
+      "arxiv.org/search HTML listing (two queries; no parsable results; page content: Search | arXiv e-print repository MathJax.Hub.Config({ messageStyle: 'none', ex)"
+    ],
+    "queries": [
+      "arXiv API: all:\"sum of a prime and two powers of two\" (empty body)",
+      "arXiv API: abs:\"prime and two powers of 2\" OR abs:\"prime and two powers of two\" (empty body)",
+      "arXiv API: all:\"two powers of two\" AND all:prime (HTTP 429, twice)",
+      "arXiv API: all:\"two powers of 2\" AND all:prime (HTTP 429)",
+      "arxiv.org/search: \"two powers of 2\" prime (page downloaded but no result entries parsed; treated as empty)",
+      "arxiv.org/search: \"two powers of two\" prime (page downloaded but no result entries parsed; treated as empty)",
+      "direct fetch: arXiv 0905.3809 (Pan), msp.org PJM 36-1 p09 (Crocker), OEIS A006286, following references on erdosproblems.com/9"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/9",
+      "quote": "proved that there are infinitely many odd integers not of this form; his proof in fact proves there are",
+      "claim": "The erdosproblems.com entry for Problem 9 attributes to Crocker [Cr71] a result that infinitely many odd integers are not of the form prime plus two powers of 2, with a quantitative lower bound; the page lists a later improvement by Pan [Pa11] and does not record a positive-upper-density result."
+    },
+    {
+      "url": "https://www.erdosproblems.com/9",
+      "quote": "believed this cannot be proved by covering systems, i.e. integers of the form",
+      "claim": "The erdosproblems.com entry reports a belief attributed to Erdos that the question cannot be settled by covering systems."
+    },
+    {
+      "url": "https://arxiv.org/abs/0905.3809",
+      "quote": "y is odd and not of the form p+2^a+2^b",
+      "claim": "The abstract of Hao Pan's arXiv paper 0905.3809 states a lower bound of order x^(1-epsilon) for the count of odd y up to x not of the form p+2^a+2^b; this is a weaker statement than positive upper density."
+    },
+    {
+      "url": "https://msp.org/pjm/1971/36-1/p09.xhtml",
+      "quote": "There is an infinity of distinct, positive odd integers not representable",
+      "claim": "The abstract of Crocker's 1971 Pacific J. Math. paper states as Theorem I the infinitude of odd integers not representable as a prime plus two positive powers of 2 (a weaker variant of the density question)."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/9.lean",
+      "quote": "@[category research open, question, AMS 5 11]",
+      "claim": "The Lean file tags the main statement erdos_9 (positive upper density) as 'research open'."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/9.lean",
+      "quote": "credits Schinzel with proving that there are",
+      "claim": "The Lean file's docstring for the variant erdos_9.variants.infinite (tagged 'research solved' in the file) says Erdos credits Schinzel with the infinitude result, without a reference."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/9",
+      "quote": "would give a covering systems proof that there are infinitely many integers not of the form a prime plus two powers of",
+      "claim": "A forum comment on the Problem 9 thread discusses the relation between a related conjecture of Erdos and covering-system proofs of infinitude; the thread shows no proof claims for the density question."
+    },
+    {
+      "url": "https://oeis.org/A006286",
+      "quote": "Numbers not of form p + 2^x + 2^y.",
+      "claim": "OEIS A006286 lists the numbers not of the form prime plus two powers of 2, and links Crocker 1971 and Pan 2009 as references."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 88646,
+    "minutes": 3,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with the Bash tool (curl, Python) and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

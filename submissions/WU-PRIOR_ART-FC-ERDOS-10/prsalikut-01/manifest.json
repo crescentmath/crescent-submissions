@@ -1,0 +1,80 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-10",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-10/ (task page)",
+      "https://www.erdosproblems.com/10",
+      "https://www.erdosproblems.com/forum/thread/10 (comments)",
+      "https://www.erdosproblems.com/forum/thread/10/proof-claims",
+      "https://www.erdosproblems.com/9",
+      "formal-conjectures FormalConjectures/ErdosProblems/10.lean (GitHub raw, main)",
+      "arXiv API (export.arxiv.org) and arXiv abstract pages math/0201299, 1404.5669, 2312.04120, 2602.14368, 2605.17825, 2609.38408, 2610.15784",
+      "en.wikipedia.org/wiki/Romanov's_theorem (read, not cited)",
+      "link.springer.com and eudml.org (attempted for Gallagher; blocked or wrong record, not cited)",
+      "msp.org Pacific J. Math. 36-1 (attempted for Crocker 1971; fetched page was a different article, not cited)",
+      "NOT searched: MathSciNet, zbMATH, Google Scholar, general web search engines, the full text of any paper (abstracts only), Gallagher 1975/76 and Granville-Soundararajan 1998 originals, Guy's Unsolved Problems, non-English literature, the Palomar registry entries listed on the task page"
+    ],
+    "queries": [
+      "arXiv API: all:\"powers of 2\" AND all:prime AND all:Romanoff (1 hit)",
+      "arXiv API: abs:\"sum of a prime and\" AND abs:\"powers of\" (20 hits, related only)",
+      "arXiv API: abs:\"prime\" AND abs:\"two powers of 2\" (0 hits)",
+      "arXiv API: all:\"Erdos problem 10\" OR all:\"prime and at most\" (15 hits, none relevant beyond those already seen)",
+      "direct fetch: erdosproblems.com/10, /9, /forum/thread/10, /forum/thread/10/proof-claims",
+      "direct fetch: formal-conjectures ErdosProblems/10.lean"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/10",
+      "quote": "Erdős described this as 'probably unattackable'.",
+      "claim": "The erdosproblems.com page for Problem 10 (last edited 11 April 2026 per the page) reports Erdos's own assessment of the question; the page does not report a resolution of the main question."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/10/proof-claims",
+      "quote": "this is the Grechuk variant in the remarks, not a solution of the main Problem 10 question.",
+      "claim": "The single proof claim listed for Problem 10 (submitted 2026-08-07) says it addresses only a variant (infinitely many even numbers not a prime plus at most 3 powers of two), not the main question. The page itself says listing is no guarantee of correctness."
+    },
+    {
+      "url": "https://www.erdosproblems.com/9",
+      "quote": "proved that there are infinitely many odd integers not of this form",
+      "claim": "Related weaker result reported on the Problem 9 page: per that page, Crocker showed infinitely many odd integers are not a prime plus two powers of two, so k=2 is reported not to suffice."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/10.lean",
+      "quote": "@[category research open, question, AMS 5 11]",
+      "claim": "The formal-conjectures Lean file for Erdos Problem 10 (main branch, fetched 2026-12-13) carries a 'research open' category tag on the statement erdos_10."
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0201299",
+      "quote": "It is shown that every sufficiently large even integer is a sum of two primes and exactly 13 powers of 2.",
+      "claim": "Close variant (Linnik-Goldbach problem, two primes instead of one): Heath-Brown and Puchta's abstract states a bounded number of powers of 2 suffices alongside two primes. This is a different statement from Problem 10."
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.15784",
+      "quote": "concerns the representation of sufficiently large even integers as the sum of two primes and a bounded number of powers of two.",
+      "claim": "Recent (October 2026) arXiv work by Li and Liu on the same two-prime variant; the abstract concerns two primes plus boundedly many powers of two, not one prime."
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.38408",
+      "quote": "Romanoff proved that the set of integers admitting such a representation has positive lower density.",
+      "claim": "Related partial result as described in Radomskii's September 2026 abstract: integers that are a prime plus one power of two have positive lower density (Romanoff)."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 95445,
+    "minutes": 2,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with curl, the arXiv API and a Python quote-check script; no general web search was used; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

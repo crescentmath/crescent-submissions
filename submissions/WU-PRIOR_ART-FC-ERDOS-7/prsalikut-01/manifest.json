@@ -1,0 +1,78 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-7",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-7/ (statement page)",
+      "https://www.erdosproblems.com/7 (problem page, last edited 22 January 2026 per the page)",
+      "https://www.erdosproblems.com/forum/thread/7 (forum thread, 23 comments listed; read in part, including a May 2026 proposed proof that other commenters in the thread dispute)",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/7.lean",
+      "https://arxiv.org/abs/1703.02133",
+      "https://arxiv.org/abs/1901.11465",
+      "https://arxiv.org/abs/1811.03547",
+      "https://arxiv.org/abs/1307.0874 (read, not cited: minimum modulus problem, a different question)",
+      "arXiv API export.arxiv.org/api/query (all queries failed: empty body or HTTP 429, so no systematic arXiv search was completed)"
+    ],
+    "queries": [
+      "arXiv API: all:\"covering system\" AND all:\"odd moduli\" (empty response, no results obtained)",
+      "arXiv API: all:\"odd covering\" AND all:congruences (empty response, no results obtained)",
+      "arXiv API: all:\"covering systems\" AND all:squarefree AND all:odd (empty response, no results obtained)",
+      "arXiv API: all:\"covering systems\" AND all:odd (HTTP 429)",
+      "arXiv API: all:\"covering systems\" AND all:\"odd moduli\" (HTTP 429)",
+      "direct fetch of arXiv abstract pages 1703.02133, 1901.11465, 1811.03547, 1307.0874 (identified from the references named on erdosproblems.com/7)"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/7",
+      "quote": "They also asked whether there can be a covering system such that all the moduli are odd and squarefree.",
+      "claim": "The erdosproblems.com page for Problem 7 records a related variant asked alongside the odd-moduli question: the case of moduli that are odd and squarefree. The page goes on to attribute a negative answer for that variant to Balister, Bollobas, Morris, Sahasrabudhe and Tiba."
+    },
+    {
+      "url": "https://www.erdosproblems.com/7",
+      "quote": "who also prove that if an odd covering system exists then the least common multiple of its moduli must be divisible by",
+      "claim": "The erdosproblems.com page reports a published necessary condition on the least common multiple of the moduli of any odd covering system (a partial result; the page lists the problem itself with a prize and no proof claims)."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/7.lean",
+      "quote": "@[category research open, question, AMS 11]",
+      "claim": "The Lean statement erdos_7 in formal-conjectures is tagged 'research open' in the file as downloaded on 2026-12-13 (main branch)."
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.02133",
+      "quote": "We prove that every distinct covering system has a modulus divisible by either 2 or 3.",
+      "claim": "Hough and Nielsen, 'Covering systems with restricted divisibility': the abstract states a weaker result than the problem asks, namely that some modulus is divisible by 2 or 3."
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.11465",
+      "quote": "We show that if in addition one assumes the moduli are square-free, then there must be an even modulus.",
+      "claim": "Balister, Bollobas, Morris, Sahasrabudhe and Tiba, 'The Erdos-Selfridge problem with square-free moduli': the abstract states a negative answer for the square-free special case of the odd covering question."
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.03547",
+      "quote": "Selfridge asked if the moduli can be distinct and all odd",
+      "claim": "Balister, Bollobas, Morris, Sahasrabudhe and Tiba, 'On the Erdos covering problem: the density of the uncovered set': the abstract restates the question as posed in the literature and says the paper makes further progress on it."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/7",
+      "quote": "every hypothetical odd distinct covering must contain a modulus with at least four distinct prime divisors",
+      "claim": "A comment dated 15 Sep 2026 in the erdosproblems.com forum thread for Problem 7 describes self-hosted papers claiming restrictions on a hypothetical odd distinct covering; the same comment says the unrestricted question remains open. This is an unrefereed forum claim, reported as stated."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 87824,
+    "minutes": 2,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with the Bash tool (curl, grep) and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

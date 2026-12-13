@@ -1,0 +1,78 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-23",
+  "finding": "partial",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-23/",
+      "https://www.erdosproblems.com/23",
+      "https://www.erdosproblems.com/forum/thread/23 (3 comments, all on the general-k variant; not cited)",
+      "raw.githubusercontent.com google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/23.lean at main and at 86a2f58a4d (diff: main adds formal_proof links on two 'test' lemmas and renames one docstring reference; main statement identical)",
+      "https://arxiv.org/abs/2103.14179",
+      "https://arxiv.org/abs/2606.28041",
+      "https://arxiv.org/abs/0907.3928",
+      "https://arxiv.org/abs/2307.07962 (read, not cited: different extremal regime)",
+      "https://arxiv.org/abs/2611.37796 (read, not cited: unrelated)",
+      "https://arxiv.org/a/balogh_j_1 (returned a short page with no usable listing)",
+      "https://oeis.org/A389646",
+      "https://users.cecs.anu.edu.au/~bdm/data/graphs.html",
+      "Not searched: arXiv API, MathSciNet, zbMATH, Google Scholar, Semantic Scholar, journal sites, full-text PDFs, Erdos-Gyori-Simonovits 1992 paper, UCSD graphs problem collection page, OEIS A387954, the YuguangTong formal-conjectures-proofs repository"
+    ],
+    "queries": [
+      "arxiv.org/search all-fields: triangle-free \"made bipartite\" (newest first; 8 results: 2611.37796, 2606.28041, 2511.15431, 2307.07962, 2204.00093, 2103.14179, 1210.3805, 0907.3928; 2511.15431, 2204.00093, 1210.3805 titles only, not opened)",
+      "arXiv links extracted from erdosproblems.com/23 and its forum thread: none found in page source"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/23",
+      "quote": "shows that this would be the best possible. The best known bound is due to Balogh, Clemen, and Lidicky",
+      "claim": "The erdosproblems.com page for problem 23 lists the problem with a best known bound attributed to Balogh, Clemen and Lidicky, rather than a resolution."
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.14179",
+      "quote": "Here, we will extend the edge density for which this conjecture is true; we prove the conjecture for graphs with edge density at most",
+      "claim": "Balogh, Clemen and Lidicky (arXiv 2103.14179) state a partial result: the conjecture for graphs in restricted edge-density ranges, plus a weaker global bound."
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.28041",
+      "quote": "That certificate is invalid (see Comments), so the claim is withdrawn: for ",
+      "claim": "arXiv 2606.28041 (Ferudun) says its version-1 computer-assisted claim for small multiples of five was withdrawn by its author because a certificate was invalid."
+    },
+    {
+      "url": "https://arxiv.org/abs/0907.3928",
+      "quote": "In this note it is shown that there is a minimal bipartification ",
+      "claim": "arXiv 0907.3928 reports a result for the special case of Andrasfai graphs, described there as consistent with the conjecture."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/23.lean",
+      "quote": "Balogh-Clemen-Lidicky together with McKay's complete catalogue of the 23-vertex extremal",
+      "claim": "The Lean file (main branch; the same text is in pinned commit 86a2f58a4d) tags the n = 5 (25-vertex) variant 'research solved' citing Balogh-Clemen-Lidicky and McKay's catalogue, while the general statement erdos_23 is tagged 'research open'."
+    },
+    {
+      "url": "https://oeis.org/A389646",
+      "quote": "Maximum number of edges that need to be removed from a triangle-free graph on n vertices to make it bipartite.",
+      "claim": "OEIS A389646 tabulates the extremal quantity for small n, i.e. small cases have been computed."
+    },
+    {
+      "url": "https://users.cecs.anu.edu.au/~bdm/data/graphs.html",
+      "quote": "achieve the bound up to 23 vertices.",
+      "claim": "McKay's data page provides all extremal graphs for bipartization of triangle-free graphs up to 23 vertices."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 90365,
+    "minutes": 1,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with Read and Bash (curl, grep, diff, python) and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "crescent-submission/1",
+  "kind": "prior_art",
+  "unit": "WU-PRIOR_ART-FC-ERDOS-14",
+  "finding": "found",
+  "coverage": {
+    "sources": [
+      "https://crescentmath.org/problems/FC-ERDOS-14/ (statement source)",
+      "https://www.erdosproblems.com/14",
+      "https://www.erdosproblems.com/forum/thread/14",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/14.lean",
+      "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/14.lean",
+      "https://conjectures.io/results/adb53fba-0b01-4398-abab-cb9b2176eebc/solution",
+      "https://liamkruer.com/assets/work/conjectures/problems/erdos-14/paper/proof.pdf (downloaded, 95510 bytes, PDF; text not extracted, not cited)",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000033 (downloaded; entry content is rendered by script and was not readable in raw source; not cited)",
+      "arXiv API export.arxiv.org/api/query (every request returned HTTP 429 or an empty body; no arXiv results obtained)",
+      "https://arxiv.org/search/ (one query; no results listed)",
+      "Read but not cited, because the repository checker could not find the quote on the page: https://conjectures.io/results/adb53fba-0b01-4398-abab-cb9b2176eebc/solution"
+    ],
+    "queries": [
+      "arXiv API: all:\"Erdos problem 14\" (no response body / HTTP 429)",
+      "arXiv API: all:\"non-unique sums\" (HTTP 429)",
+      "arXiv API: all:\"exactly one way\" AND all:\"sum of two\" AND all:Erdos (no response body)",
+      "arXiv API: au:Kruer AND au:Kohlmeyer (no response body)",
+      "arXiv API: all:Erdos AND all:Freud AND all:\"unique\" AND all:sumset (no response body)",
+      "arXiv API: all:\"unique representation\" AND all:Sidon AND all:Erdos AND all:Freud (no response body)",
+      "arXiv API: ti:\"unique sums\" OR ti:\"uniquely represented\" AND all:Sidon (no response body)",
+      "arxiv.org/search: \"exactly one way\" sum of two elements Erdos (no results)",
+      "Followed links on erdosproblems.com/14 (formalised-proof link) and in the main-branch Lean file (KK26 PDF, Palomar entry)",
+      "Not searched: Google Scholar, MathSciNet, zbMATH, MathOverflow, journal sites, the original Erdős papers [Er92c] [Er97] [Er97e] and Erdős-Freud 1991"
+    ]
+  },
+  "citations": [
+    {
+      "url": "https://www.erdosproblems.com/14",
+      "quote": "The answer to the second question is no (and thus the answer to the first question is yes) - in fact we always have",
+      "claim": "The erdosproblems.com page for Problem 14 states that the second question is answered in the negative and the first in the affirmative, and links to a formalised proof."
+    },
+    {
+      "url": "https://www.erdosproblems.com/14",
+      "quote": "Apparently originally considered by Erdős and Nathanson, although later Erdős attributes this to Erdős, Sárközy, and Szemerédi (but gives no reference)",
+      "claim": "The erdosproblems.com page records the attribution history of the question (Erdős-Nathanson; Erdős-Sárközy-Szemerédi)."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/14.lean",
+      "quote": "The answer is yes: Kruer and Kohlmeyer [KK26] proved the stronger uniform lower bound",
+      "claim": "The current main-branch Lean file's docstring for erdos_14.parts.i attributes an affirmative answer, with a stronger uniform bound, to a September 2026 preprint by Kruer and Kohlmeyer; the declaration is tagged 'research solved' there."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/86a2f58a4d7a3a0637d15d5b2ce627592b54b956/FormalConjectures/ErdosProblems/14.lean",
+      "quote": "@[category research open, question, AMS 11]",
+      "claim": "At the commit pinned by Crescent (86a2f58a4d) the Lean declarations for Erdős 14 carried the tag 'research open'; the main-branch file read on 2026-12-13 differs."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/14",
+      "quote": "the lower bound Erdős and Freud state they could not prove",
+      "claim": "A forum comment (BitterLemma, 17 Aug 2026) reports exact computations of the finite analogue E(N) and notes that the square-root lower bound was something Erdős and Freud said they could not prove."
+    },
+    {
+      "url": "https://www.erdosproblems.com/forum/thread/14",
+      "quote": "It is easy to construct a sequence where the number of exceptions is",
+      "claim": "A forum comment (BorisAlexeev, 2 Sep 2025) identifies and translates the Erdős-Freud 1991 Mat. Lapok passage posing the finite analogue with an easy upper-bound construction."
+    }
+  ],
+  "harness": {
+    "id": "HX-PRIOR-ART",
+    "version": "0.1.0"
+  },
+  "budget": {
+    "tokens": 94339,
+    "minutes": 3,
+    "model_class": "frontier_hosted"
+  },
+  "autonomy": "autonomous",
+  "contributor": "prsalikut",
+  "ai_assistance": "Claude Fable 5.2 (Anthropic) running in Claude Code with the Bash tool (curl, grep) and a Python quote-check script; no human reviewed the citations",
+  "license": "CC-BY-4.0",
+  "created": "2026-12-13"
+}
